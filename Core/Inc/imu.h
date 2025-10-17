@@ -23,6 +23,7 @@ public:
     };
     void acc_calculate();
     void gyro_calculate();
+    void imu_yaww_roll_pitch();
 };
 #ifdef __cplusplus
 }

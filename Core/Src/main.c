@@ -51,6 +51,8 @@ uint8_t rx_acc_data[6];
 uint8_t rx_gyro_data[6];
 float acc_data[3];
 float gyro_data[3];
+float yaw=0.0,pitch=0.0,roll=0.0;
+float yaw_test,pitch_test,roll_test;
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
