@@ -18,8 +18,10 @@
 /* USER CODE END Header */
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
+#include "dma.h"
 #include "spi.h"
 #include "tim.h"
+#include "usart.h"
 #include "gpio.h"
 
 /* Private includes ----------------------------------------------------------*/
@@ -53,6 +55,8 @@ float acc_data[3];
 float gyro_data[3];
 float yaw=0.0,pitch=0.0,roll=0.0;
 float yaw_test,pitch_test,roll_test;
+
+uint8_t rx_data1[32];
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -95,11 +99,14 @@ int main(void)
 
   /* Initialize all configured peripherals */
   MX_GPIO_Init();
+  MX_DMA_Init();
   MX_SPI1_Init();
   MX_TIM6_Init();
+  MX_USART3_UART_Init();
   /* USER CODE BEGIN 2 */
   bmi088_init();
   HAL_TIM_Base_Start_IT(&htim6);
+  HAL_UARTEx_ReceiveToIdle_DMA(&huart3,rx_data1,32);
   /* USER CODE END 2 */
 
   /* Infinite loop */

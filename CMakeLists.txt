@@ -39,6 +39,8 @@ add_executable(${CMAKE_PROJECT_NAME}
         Core/Src/imu.cpp
         Core/Src/callback.cpp
         Core/Src/main.c
+        Core/Src/remote_control.cpp
+        Core/Inc/remote_control.h
 )
 
 # Add STM32CubeMX generated sources

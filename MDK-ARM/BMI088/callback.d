@@ -33,4 +33,6 @@ bmi088/callback.o: ..\Core\Src\callback.cpp ..\Core\Inc\main.h \
   ..\Drivers\STM32F4xx_HAL_Driver\Inc\stm32f4xx_hal_spi.h \
   ..\Drivers\STM32F4xx_HAL_Driver\Inc\stm32f4xx_hal_tim.h \
   ..\Drivers\STM32F4xx_HAL_Driver\Inc\stm32f4xx_hal_tim_ex.h \
-  ..\Core\Inc\imu.h
+  ..\Drivers\STM32F4xx_HAL_Driver\Inc\stm32f4xx_hal_uart.h \
+  ..\Core\Inc\imu.h ..\Core\Inc\usart.h ..\Core\Inc\remote_control.h \
+  D:\keil5\core\ARM\ARMCLANG\Bin\..\include\libcxx\cstdint
